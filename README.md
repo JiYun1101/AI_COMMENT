@@ -1,4 +1,7 @@
 # AI Comment Recommender
+<img width="2536" height="1210" alt="image" src="https://github.com/user-attachments/assets/cb46ab2c-0425-40db-8d04-c5c216330529" />
+
+<img width="2728" height="1468" alt="image" src="https://github.com/user-attachments/assets/db15529d-22c9-4b02-b690-26d8a08cd94c" />
 
 YouTube 영상의 맥락을 **코드로 수집·분류**하고, 기존 댓글 데이터의 반응 패턴을 참고해 **LLM이 새 댓글 후보만 생성**한 뒤 안전 필터와 반응 예측 모델로 상위 댓글을 추천하는 MVP입니다.
 
