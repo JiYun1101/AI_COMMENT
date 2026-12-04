@@ -1,5 +1,4 @@
 # AI Comment Recommender
-<img width="2536" height="1210" alt="image" src="https://github.com/user-attachments/assets/cb46ab2c-0425-40db-8d04-c5c216330529" />
 
 <img width="2728" height="1468" alt="image" src="https://github.com/user-attachments/assets/db15529d-22c9-4b02-b690-26d8a08cd94c" />
 
